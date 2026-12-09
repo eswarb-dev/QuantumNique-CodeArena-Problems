@@ -6,9 +6,9 @@ A Java-based study repository for placement training problems from the [QuantumN
 
 | Platform | Easy | Medium | Hard | Documented | Verified solved | Portal count* |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: |
-| **LCode** | [Easy (4)](./LCode/EASY.md) | [Medium (2)](./LCode/MEDIUM.md) | [Hard (0)](./LCode/HARD.md) | 6 | — | 338 |
-| **EBit** | [Easy (4)](./EBit/EASY.md) | [Medium (2)](./EBit/MEDIUM.md) | [Hard (0)](./EBit/HARD.md) | 6 | — | 388 |
-| **HEarth** | [Easy (0)](./HEarth/EASY.md) | [Medium (1)](./HEarth/MEDIUM.md) | [Hard (0)](./HEarth/HARD.md) | 1 | — | 414 |
+| **LCode** | [Easy (4)](./QuantumNique%20CodeArena/LCode%20Easy.md) | [Medium (2)](./QuantumNique%20CodeArena/LCode%20Medium.md) | [Hard (0)](./QuantumNique%20CodeArena/LCode%20Hard.md) | 6 | — | 338 |
+| **EBit** | [Easy (4)](./QuantumNique%20CodeArena/EBit%20Easy.md) | [Medium (2)](./QuantumNique%20CodeArena/EBit%20Medium.md) | [Hard (0)](./QuantumNique%20CodeArena/EBit%20Hard.md) | 6 | — | 388 |
+| **HEarth** | [Easy (0)](./QuantumNique%20CodeArena/HEarth%20Easy.md) | [Medium (1)](./QuantumNique%20CodeArena/HEarth%20Medium.md) | [Hard (0)](./QuantumNique%20CodeArena/HEarth%20Hard.md) | 1 | — | 414 |
 | **Total** | **8** | **5** | **0** | **13** | **—** | **1,140** |
 
 \* Portal counts are the numbers visible in the supplied screenshots (9 December 2026); they are not verified solved counts. Counts in difficulty links represent documented problems. `—` means the portal's accepted/solved status could not be retrieved, not zero solved.
@@ -25,61 +25,61 @@ Select a problem to open its explanation and Java solution directly. Original pr
 
 ### LCode
 
-**[Easy (4)](./LCode/EASY.md)**
+**[Easy (4)](./QuantumNique%20CodeArena/LCode%20Easy.md)**
 
 | Program | Problem |
 | :--- | :--- |
-| Program 1 | [Image Smoother](./LCode/EASY.md#program-1---image-smoother) |
-| Program 2 | [Longest Harmonious Subsequence](./LCode/EASY.md#program-2---longest-harmonious-subsequence) |
-| Program 3 | [Set Mismatch](./LCode/EASY.md#program-3---set-mismatch) |
-| Program 4 | [1-bit and 2-bit Characters](./LCode/EASY.md#program-4---1-bit-and-2-bit-characters) |
+| Program 1 | [Image Smoother](./QuantumNique%20CodeArena/LCode%20Easy.md#program-1---image-smoother) |
+| Program 2 | [Longest Harmonious Subsequence](./QuantumNique%20CodeArena/LCode%20Easy.md#program-2---longest-harmonious-subsequence) |
+| Program 3 | [Set Mismatch](./QuantumNique%20CodeArena/LCode%20Easy.md#program-3---set-mismatch) |
+| Program 4 | [1-bit and 2-bit Characters](./QuantumNique%20CodeArena/LCode%20Easy.md#program-4---1-bit-and-2-bit-characters) |
 
-**[Medium (2)](./LCode/MEDIUM.md)**
+**[Medium (2)](./QuantumNique%20CodeArena/LCode%20Medium.md)**
 
 | Program | Problem |
 | :--- | :--- |
-| Program 6 | [Apply Discount to Prices](./LCode/MEDIUM.md#program-6---apply-discount-to-prices) |
-| Program 9 | [Bitwise OR of Even Numbers in an Array](./LCode/MEDIUM.md#program-9---bitwise-or-of-even-numbers-in-an-array) |
+| Program 6 | [Apply Discount to Prices](./QuantumNique%20CodeArena/LCode%20Medium.md#program-6---apply-discount-to-prices) |
+| Program 9 | [Bitwise OR of Even Numbers in an Array](./QuantumNique%20CodeArena/LCode%20Medium.md#program-9---bitwise-or-of-even-numbers-in-an-array) |
 
-**[Hard (0)](./LCode/HARD.md)**
+**[Hard (0)](./QuantumNique%20CodeArena/LCode%20Hard.md)**
 
 No programs documented yet.
 
 ### EBit
 
-**[Easy (4)](./EBit/EASY.md)**
+**[Easy (4)](./QuantumNique%20CodeArena/EBit%20Easy.md)**
 
 | Program | Problem |
 | :--- | :--- |
-| Program 1 | [Find the Discount](./EBit/EASY.md#program-1---find-the-discount) |
-| Program 2 | [50-30-20 Strategy](./EBit/EASY.md#program-2---50-30-20-strategy) |
-| Program 3 | [Add a Consecutive List of Numbers](./EBit/EASY.md#program-3---add-a-consecutive-list-of-numbers) |
-| Program 4 | [Add the Index](./EBit/EASY.md#program-4---add-the-index) |
+| Program 1 | [Find the Discount](./QuantumNique%20CodeArena/EBit%20Easy.md#program-1---find-the-discount) |
+| Program 2 | [50-30-20 Strategy](./QuantumNique%20CodeArena/EBit%20Easy.md#program-2---50-30-20-strategy) |
+| Program 3 | [Add a Consecutive List of Numbers](./QuantumNique%20CodeArena/EBit%20Easy.md#program-3---add-a-consecutive-list-of-numbers) |
+| Program 4 | [Add the Index](./QuantumNique%20CodeArena/EBit%20Easy.md#program-4---add-the-index) |
 
-**[Medium (2)](./EBit/MEDIUM.md)**
+**[Medium (2)](./QuantumNique%20CodeArena/EBit%20Medium.md)**
 
 | Program | Problem |
 | :--- | :--- |
-| Program 4 | [Any Prime Number in Range](./EBit/MEDIUM.md#program-4---any-prime-number-in-range) |
-| Program 5 | [Array Multiplier](./EBit/MEDIUM.md#program-5---array-multiplier) |
+| Program 4 | [Any Prime Number in Range](./QuantumNique%20CodeArena/EBit%20Medium.md#program-4---any-prime-number-in-range) |
+| Program 5 | [Array Multiplier](./QuantumNique%20CodeArena/EBit%20Medium.md#program-5---array-multiplier) |
 
-**[Hard (0)](./EBit/HARD.md)**
+**[Hard (0)](./QuantumNique%20CodeArena/EBit%20Hard.md)**
 
 No programs documented yet.
 
 ### HEarth
 
-**[Easy (0)](./HEarth/EASY.md)**
+**[Easy (0)](./QuantumNique%20CodeArena/HEarth%20Easy.md)**
 
 No programs documented yet.
 
-**[Medium (1)](./HEarth/MEDIUM.md)**
+**[Medium (1)](./QuantumNique%20CodeArena/HEarth%20Medium.md)**
 
 | Program | Problem |
 | :--- | :--- |
-| Program 5 | [2 Arrays](./HEarth/MEDIUM.md#program-5---2-arrays) |
+| Program 5 | [2 Arrays](./QuantumNique%20CodeArena/HEarth%20Medium.md#program-5---2-arrays) |
 
-**[Hard (0)](./HEarth/HARD.md)**
+**[Hard (0)](./QuantumNique%20CodeArena/HEarth%20Hard.md)**
 
 No programs documented yet.
 
